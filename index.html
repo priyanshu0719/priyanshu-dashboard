@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Priyanshu Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<button class="menu-toggle">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Dashboard</span>
+        </div>
+
+        <ul class="nav-menu">
+
+            <li class="nav-item active" data-target="dashboard">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li class="nav-item" data-target="courses">
+                <i class="fa-solid fa-book"></i>
+                Courses
+            </li>
+
+            <li class="nav-item" data-target="analytics">
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li class="nav-item" data-target="settings">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+        <div class="upgrade-box">
+            <h3>Upgrade Pro</h3>
+            <p>Access premium resources and advanced courses.</p>
+            <button>Upgrade</button>
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <div class="search-box">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <div class="profile">
+                <img src="./assets/my-avatar.png" alt="">
+                <span>Priyanshu</span>
+            </div>
+
+        </div>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page active-page">
+
+            <div class="hero">
+
+                <div>
+                 <h1>Welcome Back, Priyanshu 👋</h1>
+<p>
+You completed 82% of your weekly learning goal.
+Keep up the momentum and continue building projects.
+</p>
+                </div>
+
+                <div class="hero-icon">
+                    🚀
+                </div>
+
+            </div>
+
+            <div class="content-grid">
+
+                <div class="left">
+
+                    <h2>Your Courses</h2>
+
+                    <div class="course-grid">
+
+                        <div class="course-card">
+                            <h3>HTML Mastery</h3>
+
+                            <div class="progress">
+                                <div class="progress-fill" data-width="80"></div>
+                            </div>
+
+                            <span>80%</span>
+                        </div>
+
+                        <div class="course-card">
+                            <h3>CSS Advanced</h3>
+
+                            <div class="progress">
+                                <div class="progress-fill" data-width="65"></div>
+                            </div>
+
+                            <span>65%</span>
+                        </div>
+
+                        <div class="course-card">
+                            <h3>JavaScript Pro</h3>
+
+                            <div class="progress">
+                                <div class="progress-fill" data-width="50"></div>
+                            </div>
+
+                            <span>50%</span>
+                        </div>
+
+                    </div>
+
+                    <div class="activity">
+                        <h2>Your Activity</h2>
+
+                        <div class="chart">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="right">
+
+                    <div class="calendar-card">
+                        <h3>My Progress</h3>
+
+                        <div class="calendar">
+
+                            <span>1</span>
+                            <span>2</span>
+                            <span>3</span>
+                            <span>4</span>
+                            <span>5</span>
+                            <span>6</span>
+                            <span>7</span>
+
+                            <span>8</span>
+                            <span>9</span>
+                            <span>10</span>
+                            <span>11</span>
+                            <span>12</span>
+                            <span>13</span>
+                            <span>14</span>
+
+                            <span>15</span>
+                            <span>16</span>
+                            <span>17</span>
+                            <span>18</span>
+                            <span>19</span>
+                            <span>20</span>
+                            <span>21</span>
+
+                            <span>22</span>
+                            <span>23</span>
+                            <span>24</span>
+                            <span>25</span>
+                            <span>26</span>
+                            <span>27</span>
+                            <span>28</span>
+
+                        </div>
+                    </div>
+
+                    <div class="tasks-card">
+
+                        <h3>Upcoming Tasks</h3>
+
+                        <div class="task">
+                            <span>🎨</span>
+                            Portfolio Redesign
+                        </div>
+
+                        <div class="task">
+                            <span>💻</span>
+                            React Components Practice
+                        </div>
+
+                        <div class="task">
+                            <span>📱</span>
+                            API Integration Project
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COURSES -->
+        <section id="courses" class="page">
+
+    <h1>Courses</h1>
+
+    <div class="course-grid">
+
+        <!-- HTML -->
+        <div class="course-card">
+            <div class="course-image-container">
+                <img src="./assets/html.png" alt="HTML Course" class="course-image">
+                <button class="watch-btn"
+                    data-url="https://youtu.be/qz0aGYrrlhU?si=JyI_GHj0GTMTkFRv">
+                    ▶ Watch Course
+                </button>
+            </div>
+            <h3>HTML Course</h3>
+        </div>
+
+        <!-- CSS -->
+        <div class="course-card">
+            <div class="course-image-container">
+                <img src="./assets/css.png" alt="CSS Course" class="course-image">
+                <button class="watch-btn"
+                    data-url="https://youtu.be/wRNinF7YQqQ?si=6tBg8J4qBqoVRAPB">
+                    ▶ Watch Course
+                </button>
+            </div>
+            <h3>CSS Course</h3>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="course-card">
+            <div class="course-image-container">
+                <img src="./assets/javascript.png" alt="JavaScript Course" class="course-image">
+                <button class="watch-btn"
+                    data-url="https://youtu.be/W6NZfCO5SIk?si=Tou9ajNlc6kpfo3y">
+                    ▶ Watch Course
+                </button>
+            </div>
+            <h3>JavaScript Course</h3>
+        </div>
+
+        <!-- Web Development -->
+        <div class="course-card">
+            <div class="course-image-container">
+                <img src="./assets/web.png" alt="Web Development Course" class="course-image">
+                <button class="watch-btn"
+                    data-url="https://youtu.be/GxmfcnU3feo?si=rW1sRwrlPOHUlmet">
+                    ▶ Watch Course
+                </button>
+            </div>
+            <h3>Web Development</h3>
+        </div>
+
+        <!-- Java -->
+        <div class="course-card">
+            <div class="course-image-container">
+                <img src="./assets/java.png" alt="Java Course" class="course-image">
+                <button class="watch-btn"
+                    data-url="https://youtu.be/eIrMbAQSU34?si=_st3EMg8FjXRo53-">
+                    ▶ Watch Course
+                </button>
+            </div>
+            <h3>Java Course</h3>
+        </div>
+
+        <!-- DSA -->
+        <div class="course-card">
+            <div class="course-image-container">
+                <img src="./assets/dsa.png" alt="DSA Course" class="course-image">
+                <button class="watch-btn"
+                    data-url="https://youtu.be/0bHoB32fuj0?si=rwqkiSyuYmBC2ynC">
+                    ▶ Watch Course
+                </button>
+            </div>
+            <h3>DSA Course</h3>
+        </div>
+
+    </div>
+
+</section>
+        <!-- ANALYTICS -->
+        <!-- ANALYTICS -->
+<section id="analytics" class="page">
+
+    <h1 class="analytics-title">Learning Analytics Dashboard</h1>
+
+    <!-- Top Stats -->
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h4>Total Courses</h4>
+            <h2>18</h2>
+        </div>
+
+        <div class="stat-card">
+            <h4>Completed</h4>
+            <h2>11</h2>
+        </div>
+
+        <div class="stat-card">
+            <h4>Completion Rate</h4>
+            <h2>82%</h2>
+        </div>
+
+        <div class="stat-card">
+            <h4>Learning Hours</h4>
+            <h2>156h</h2>
+        </div>
+
+        <div class="stat-card">
+            <h4>Current Streak</h4>
+            <h2>21 Days</h2>
+        </div>
+
+    </div>
+
+    <!-- Analytics Grid -->
+    <div class="analytics-dashboard">
+
+        <!-- Skills -->
+        <div class="analytics-box">
+            <h3>Skills Progress</h3>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="bar">
+                    <div class="fill html"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="bar">
+                    <div class="fill css"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="bar">
+                    <div class="fill js"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <span>Java</span>
+                <div class="bar">
+                    <div class="fill java"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weekly Activity -->
+        <div class="analytics-box">
+            <h3>Weekly Activity</h3>
+
+            <div class="activity-chart">
+
+                <div style="height:70%"><span>Mon</span></div>
+                <div style="height:90%"><span>Tue</span></div>
+                <div style="height:50%"><span>Wed</span></div>
+                <div style="height:100%"><span>Thu</span></div>
+                <div style="height:80%"><span>Fri</span></div>
+                <div style="height:60%"><span>Sat</span></div>
+                <div style="height:75%"><span>Sun</span></div>
+
+            </div>
+        </div>
+
+        <!-- Course Distribution -->
+        <div class="analytics-box">
+            <h3>Course Categories</h3>
+
+            <div class="circle-chart">
+                <div class="circle">
+                    <span>100%</span>
+                </div>
+
+                <ul>
+                    <li>HTML - 25%</li>
+                    <li>CSS - 20%</li>
+                    <li>JavaScript - 30%</li>
+                    <li>Java - 15%</li>
+                    <li>DSA - 10%</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Learning Time -->
+        <div class="analytics-box">
+            <h3>Learning Hours</h3>
+
+            <div class="hours-chart">
+
+                <div style="height:120px">120h</div>
+                <div style="height:90px">90h</div>
+                <div style="height:70px">70h</div>
+                <div style="height:50px">50h</div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- SETTINGS -->
+        <section id="settings" class="page">
+
+    <h1 class="settings-title">Account Settings</h1>
+
+    <div class="settings-layout">
+
+        <!-- Profile Card -->
+
+        <div class="settings-card">
+
+            <h3>👤 Profile Information</h3>
+
+            <div class="profile-settings">
+
+                <img src="./assets/my-avatar.png" alt="Profile">
+
+                <button class="upload-btn">
+                    Change Photo
+                </button>
+
+            </div>
+
+            <label>Full Name</label>
+            <input type="text" value="Priyanshu Kandu">
+
+            <label>Email Address</label>
+            <input type="email" value="priyanshukandu079@gmail.com">
+
+            <label>College</label>
+            <input type="text" value="Atria Institute of Technology">
+
+        </div>
+
+        <!-- Preferences -->
+        <div class="settings-card">
+
+            <h3>⚙ Preferences</h3>
+
+            <div class="setting-row">
+                <span>Dark Mode</span>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting-row">
+                <span>Email Notifications</span>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting-row">
+                <span>Course Reminders</span>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting-row">
+                <span>Weekly Reports</span>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+        </div>
+
+        <!-- Learning Goals -->
+        <div class="settings-card">
+
+            <h3>🎯 Learning Goals</h3>
+
+            <label>Hours Per Week</label>
+            <input type="number" value="15">
+
+            <label>Target Courses</label>
+            <input type="number" value="12">
+
+            <label>Current Streak Goal</label>
+            <input type="number" value="30">
+
+        </div>
+
+        <!-- Security -->
+        <div class="settings-card">
+
+            <h3>🔒 Security</h3>
+
+
+        <button id="changePasswordBtn" class="settings-btn">
+    Change Password
+</button>
+
+<button id="enable2faBtn" class="settings-btn">
+    Enable 2FA
+</button>
+
+<button id="logoutBtn" class="settings-btn danger">
+    Logout
+</button>
+
+
+
+        </div>
+
+    </div>
+
+<button id="saveSettingsBtn" class="save-settings">
+    Save Changes
+</button>
+</section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+
+
+
+
+</body>
+</html>
